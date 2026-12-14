@@ -4,7 +4,11 @@ app = Flask(__name__,template_folder="../templates")
 def home():
       return render_template('about.html')
       
-      
+#creating routes for pracitce
+@app.route('/about')
+def about():
+      return render_template('about.html')
+ 
 if __name__ == "__main__":
       app.run(debug=True)
       
